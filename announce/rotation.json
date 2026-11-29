@@ -28,7 +28,8 @@
     "https://candanumut.github.io/breath_aurora": "2026-11-25",
     "https://candanumut.github.io/minetogether": "2026-11-26",
     "https://candanumut.github.io/complete_human": "2026-11-27",
-    "https://candanumut.github.io/one": "2026-11-28"
+    "https://candanumut.github.io/one": "2026-11-28",
+    "https://candanumut.github.io/mathbomb": "2026-11-29"
   },
   "used": {
     "showcase": [
@@ -93,10 +94,22 @@
     ],
     "one": [
       0
+    ],
+    "Mathbomb": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-11-29",
+      "app": "Mathbomb",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117702035544081798",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n3iakvylwh2z"
+      }
+    },
     {
       "date": "2026-11-28",
       "app": "one",
