@@ -29,7 +29,8 @@
     "https://candanumut.github.io/minetogether": "2026-11-26",
     "https://candanumut.github.io/complete_human": "2026-11-27",
     "https://candanumut.github.io/one": "2026-11-28",
-    "https://candanumut.github.io/mathbomb": "2026-11-29"
+    "https://candanumut.github.io/mathbomb": "2026-11-29",
+    "https://candanumut.github.io/housing": "2026-12-01"
   },
   "used": {
     "showcase": [
@@ -97,10 +98,22 @@
     ],
     "Mathbomb": [
       0
+    ],
+    "housing": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-01",
+      "app": "housing",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117709544683945472",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n3llbozksx2i"
+      }
+    },
     {
       "date": "2026-11-29",
       "app": "Mathbomb",
