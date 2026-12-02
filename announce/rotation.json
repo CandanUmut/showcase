@@ -30,7 +30,8 @@
     "https://candanumut.github.io/complete_human": "2026-11-27",
     "https://candanumut.github.io/one": "2026-11-28",
     "https://candanumut.github.io/mathbomb": "2026-11-29",
-    "https://candanumut.github.io/housing": "2026-12-01"
+    "https://candanumut.github.io/housing": "2026-12-01",
+    "https://candanumut.github.io/joyofliving": "2026-12-02"
   },
   "used": {
     "showcase": [
@@ -101,10 +102,22 @@
     ],
     "housing": [
       0
+    ],
+    "Joyofliving": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-02",
+      "app": "Joyofliving",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117716896152976512",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n3otqqdtub23"
+      }
+    },
     {
       "date": "2026-12-01",
       "app": "housing",
