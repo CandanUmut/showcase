@@ -32,7 +32,8 @@
     "https://candanumut.github.io/mathbomb": "2026-11-29",
     "https://candanumut.github.io/housing": "2026-12-01",
     "https://candanumut.github.io/joyofliving": "2026-12-02",
-    "https://candanumut.github.io/earth-sim": "2026-12-03"
+    "https://candanumut.github.io/earth-sim": "2026-12-03",
+    "https://candanumut.github.io/risksofai": "2026-12-04"
   },
   "used": {
     "showcase": [
@@ -109,10 +110,22 @@
     ],
     "earth-sim": [
       0
+    ],
+    "RisksofAI": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-04",
+      "app": "RisksofAI",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117730454599715137",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n3uugfsi2m2v"
+      }
+    },
     {
       "date": "2026-12-03",
       "app": "earth-sim",
