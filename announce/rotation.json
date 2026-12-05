@@ -33,7 +33,8 @@
     "https://candanumut.github.io/housing": "2026-12-01",
     "https://candanumut.github.io/joyofliving": "2026-12-02",
     "https://candanumut.github.io/earth-sim": "2026-12-03",
-    "https://candanumut.github.io/risksofai": "2026-12-04"
+    "https://candanumut.github.io/risksofai": "2026-12-04",
+    "https://candanumut.github.io/pusula": "2026-12-05"
   },
   "used": {
     "showcase": [
@@ -113,10 +114,22 @@
     ],
     "RisksofAI": [
       0
+    ],
+    "Pusula": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-05",
+      "app": "Pusula",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117736058948075509",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n3xe2xud4222"
+      }
+    },
     {
       "date": "2026-12-04",
       "app": "RisksofAI",
