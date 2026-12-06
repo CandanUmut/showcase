@@ -34,7 +34,8 @@
     "https://candanumut.github.io/joyofliving": "2026-12-02",
     "https://candanumut.github.io/earth-sim": "2026-12-03",
     "https://candanumut.github.io/risksofai": "2026-12-04",
-    "https://candanumut.github.io/pusula": "2026-12-05"
+    "https://candanumut.github.io/pusula": "2026-12-05",
+    "https://candanumut.github.io/boppo": "2026-12-06"
   },
   "used": {
     "showcase": [
@@ -117,10 +118,22 @@
     ],
     "Pusula": [
       0
+    ],
+    "boppo": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-06",
+      "app": "boppo",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117741723268790526",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n3zukseyd72i"
+      }
+    },
     {
       "date": "2026-12-05",
       "app": "Pusula",
