@@ -35,7 +35,8 @@
     "https://candanumut.github.io/earth-sim": "2026-12-03",
     "https://candanumut.github.io/risksofai": "2026-12-04",
     "https://candanumut.github.io/pusula": "2026-12-05",
-    "https://candanumut.github.io/boppo": "2026-12-06"
+    "https://candanumut.github.io/boppo": "2026-12-06",
+    "https://candanumut.github.io/animalwellfare": "2026-12-08"
   },
   "used": {
     "showcase": [
@@ -121,10 +122,22 @@
     ],
     "boppo": [
       0
+    ],
+    "Animalwellfare": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-08",
+      "app": "Animalwellfare",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117748833354732067",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n44zm3vu2e2a"
+      }
+    },
     {
       "date": "2026-12-06",
       "app": "boppo",
