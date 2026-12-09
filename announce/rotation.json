@@ -36,7 +36,8 @@
     "https://candanumut.github.io/risksofai": "2026-12-04",
     "https://candanumut.github.io/pusula": "2026-12-05",
     "https://candanumut.github.io/boppo": "2026-12-06",
-    "https://candanumut.github.io/animalwellfare": "2026-12-08"
+    "https://candanumut.github.io/animalwellfare": "2026-12-08",
+    "https://candanumut.github.io/howold": "2026-12-09"
   },
   "used": {
     "showcase": [
@@ -125,10 +126,22 @@
     ],
     "Animalwellfare": [
       0
+    ],
+    "Howold": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-09",
+      "app": "Howold",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117753748839322367",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n477hfnonn22"
+      }
+    },
     {
       "date": "2026-12-08",
       "app": "Animalwellfare",
