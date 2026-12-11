@@ -38,7 +38,8 @@
     "https://candanumut.github.io/boppo": "2026-12-06",
     "https://candanumut.github.io/animalwellfare": "2026-12-08",
     "https://candanumut.github.io/howold": "2026-12-09",
-    "https://candanumut.github.io/marriagequiz": "2026-12-10"
+    "https://candanumut.github.io/marriagequiz": "2026-12-10",
+    "https://candanumut.github.io/quizroom": "2026-12-11"
   },
   "used": {
     "showcase": [
@@ -133,10 +134,22 @@
     ],
     "marriagequiz": [
       0
+    ],
+    "Quizroom": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-11",
+      "app": "Quizroom",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117766570302794661",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n4evnwlji42v"
+      }
+    },
     {
       "date": "2026-12-10",
       "app": "marriagequiz",
