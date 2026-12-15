@@ -42,7 +42,8 @@
     "https://candanumut.github.io/quizroom": "2026-12-11",
     "https://candanumut.github.io/newbrotato": "2026-12-12",
     "https://candanumut.github.io/truth-knowability-ethics-benefit": "2026-12-13",
-    "https://candanumut.github.io/transformyourlife": "2026-12-14"
+    "https://candanumut.github.io/transformyourlife": "2026-12-14",
+    "https://candanumut.github.io/adilstore": "2026-12-15"
   },
   "used": {
     "showcase": [
@@ -149,10 +150,22 @@
     ],
     "Transformyourlife": [
       0
+    ],
+    "AdilStore": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-15",
+      "app": "AdilStore",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117790257505276836",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n4pgbmkzd22x"
+      }
+    },
     {
       "date": "2026-12-14",
       "app": "Transformyourlife",
