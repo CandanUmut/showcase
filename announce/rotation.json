@@ -44,7 +44,8 @@
     "https://candanumut.github.io/truth-knowability-ethics-benefit": "2026-12-13",
     "https://candanumut.github.io/transformyourlife": "2026-12-14",
     "https://candanumut.github.io/adilstore": "2026-12-15",
-    "https://candanumut.github.io/highorlow": "2026-12-16"
+    "https://candanumut.github.io/highorlow": "2026-12-16",
+    "https://candanumut.github.io/check": "2026-12-16"
   },
   "used": {
     "showcase": [
@@ -157,10 +158,22 @@
     ],
     "Highorlow": [
       0
+    ],
+    "check": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-16",
+      "app": "check",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117798412496004615",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n4t263tdyu2q"
+      }
+    },
     {
       "date": "2026-12-16",
       "app": "Highorlow",
