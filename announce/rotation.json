@@ -45,7 +45,8 @@
     "https://candanumut.github.io/transformyourlife": "2026-12-14",
     "https://candanumut.github.io/adilstore": "2026-12-15",
     "https://candanumut.github.io/highorlow": "2026-12-16",
-    "https://candanumut.github.io/check": "2026-12-16"
+    "https://candanumut.github.io/check": "2026-12-16",
+    "https://candanumut.github.io/protocol": "2026-12-17"
   },
   "used": {
     "showcase": [
@@ -161,10 +162,22 @@
     ],
     "check": [
       0
+    ],
+    "protocol": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-17",
+      "app": "protocol",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117803413377297240",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n4vbaa4v6a2x"
+      }
+    },
     {
       "date": "2026-12-16",
       "app": "check",
