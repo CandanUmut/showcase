@@ -46,7 +46,8 @@
     "https://candanumut.github.io/adilstore": "2026-12-15",
     "https://candanumut.github.io/highorlow": "2026-12-16",
     "https://candanumut.github.io/check": "2026-12-16",
-    "https://candanumut.github.io/protocol": "2026-12-17"
+    "https://candanumut.github.io/protocol": "2026-12-17",
+    "https://candanumut.github.io/zombie_game": "2026-12-18"
   },
   "used": {
     "showcase": [
@@ -165,10 +166,22 @@
     ],
     "protocol": [
       0
+    ],
+    "zombie_game": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-18",
+      "app": "zombie_game",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117809089528582770",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n4xrvgkpv42v"
+      }
+    },
     {
       "date": "2026-12-17",
       "app": "protocol",
