@@ -47,7 +47,8 @@
     "https://candanumut.github.io/highorlow": "2026-12-16",
     "https://candanumut.github.io/check": "2026-12-16",
     "https://candanumut.github.io/protocol": "2026-12-17",
-    "https://candanumut.github.io/zombie_game": "2026-12-18"
+    "https://candanumut.github.io/zombie_game": "2026-12-18",
+    "https://candanumut.github.io/addiction_test": "2026-12-19"
   },
   "used": {
     "showcase": [
@@ -169,10 +170,22 @@
     ],
     "zombie_game": [
       0
+    ],
+    "Addiction_test": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-19",
+      "app": "Addiction_test",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117814579818899944",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n527w4zmir2p"
+      }
+    },
     {
       "date": "2026-12-18",
       "app": "zombie_game",
