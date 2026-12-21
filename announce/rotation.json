@@ -49,7 +49,8 @@
     "https://candanumut.github.io/protocol": "2026-12-17",
     "https://candanumut.github.io/zombie_game": "2026-12-18",
     "https://candanumut.github.io/addiction_test": "2026-12-19",
-    "https://candanumut.github.io/hakikat_ucgeni": "2026-12-20"
+    "https://candanumut.github.io/hakikat_ucgeni": "2026-12-20",
+    "https://candanumut.github.io/ucgamess": "2026-12-21"
   },
   "used": {
     "showcase": [
@@ -177,10 +178,22 @@
     ],
     "hakikat_ucgeni": [
       0
+    ],
+    "UcGamess": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-21",
+      "app": "UcGamess",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117826718145019284",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n57mfykg2f2q"
+      }
+    },
     {
       "date": "2026-12-20",
       "app": "hakikat_ucgeni",
