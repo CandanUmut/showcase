@@ -1,6 +1,6 @@
 {
   "lastPosted": {
-    "https://candanumut.github.io/hifz": "2026-11-01",
+    "https://candanumut.github.io/hifz": "2026-12-22",
     "https://candanumut.github.io/clearmind": "2026-11-01",
     "https://candanumut.github.io/myttcoach": "2026-11-02",
     "https://candanumut.github.io/freelay": "2026-11-03",
@@ -181,10 +181,22 @@
     ],
     "UcGamess": [
       0
+    ],
+    "hifz": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-22",
+      "app": "hifz",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117831976408451320",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n5bx5bbrkq2b"
+      }
+    },
     {
       "date": "2026-12-21",
       "app": "UcGamess",
