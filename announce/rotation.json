@@ -2,7 +2,7 @@
   "lastPosted": {
     "https://candanumut.github.io/hifz": "2026-12-22",
     "https://candanumut.github.io/clearmind": "2026-12-23",
-    "https://candanumut.github.io/myttcoach": "2026-11-02",
+    "https://candanumut.github.io/myttcoach": "2026-12-24",
     "https://candanumut.github.io/freelay": "2026-11-03",
     "https://candanumut.github.io/dua": "2026-11-04",
     "https://candanumut.github.io/beats": "2026-11-05",
@@ -187,10 +187,22 @@
     ],
     "ClearMind": [
       0
+    ],
+    "myttcoach": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-24",
+      "app": "myttcoach",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117843258230415523",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n5gxhm2amg2i"
+      }
+    },
     {
       "date": "2026-12-23",
       "app": "ClearMind",
