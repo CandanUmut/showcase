@@ -3,7 +3,7 @@
     "https://candanumut.github.io/hifz": "2026-12-22",
     "https://candanumut.github.io/clearmind": "2026-12-23",
     "https://candanumut.github.io/myttcoach": "2026-12-24",
-    "https://candanumut.github.io/freelay": "2026-11-03",
+    "https://candanumut.github.io/freelay": "2026-12-25",
     "https://candanumut.github.io/dua": "2026-11-04",
     "https://candanumut.github.io/beats": "2026-11-05",
     "https://candanumut.github.io/growth": "2026-11-06",
@@ -190,10 +190,22 @@
     ],
     "myttcoach": [
       0
+    ],
+    "Freelay": [
+      0
     ]
   },
   "pending": null,
   "history": [
+    {
+      "date": "2026-12-25",
+      "app": "Freelay",
+      "variant": 0,
+      "links": {
+        "mastodon": "https://mastodon.social/@umtcndan/117848921609638886",
+        "bluesky": "https://bsky.app/profile/umutcandan.bsky.social/post/3n5jhwzagei2a"
+      }
+    },
     {
       "date": "2026-12-24",
       "app": "myttcoach",
